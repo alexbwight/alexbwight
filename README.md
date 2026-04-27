@@ -2,6 +2,11 @@
 
 I'm learning Python, Flask, web development, and product building by creating real deployed apps.
 
+## Current Projects
+
+- **Wealth Dashboard** — privacy-first portfolio insights app
+- **BuildPulse** — feedback collector for side projects
+
 ## Projects
 
 ### Wealth Dashboard
@@ -18,6 +23,8 @@ Features:
 - Portfolio health score
 - Future projections
 - Goal estimate
+- Monthly investing estimate
+- Daily move estimate
 - Quick insights
 - Feedback collection through BuildPulse
 
@@ -36,17 +43,27 @@ Features:
 - Create feedback pages
 - Public feedback form
 - Private feedback dashboard
-- SQLite database
+- PostgreSQL database
+- Persistent feedback storage
 - No-login MVP
 
 Tech:
-Python, Flask, SQLite, HTML/CSS, Render
+Python, Flask, PostgreSQL, psycopg2, HTML/CSS, Render
 
+
+## Recent Learning
+
+- Deployed Flask apps on Render
+- Used PostgreSQL in production
+- Connected two separate apps together
+- Added screenshots and project documentation
+- Built a feedback workflow for real users
 
 ## What I'm learning
 
 - Python
 - Flask
+- PostgreSQL
 - Databases
 - APIs
 - Git and GitHub
