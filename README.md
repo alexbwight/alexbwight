@@ -58,6 +58,7 @@ Python, Flask, PostgreSQL, psycopg2, HTML/CSS, Render
 - Connected two separate apps together
 - Added screenshots and project documentation
 - Built a feedback workflow for real users
+- Added CSV export to BuildPulse
 
 ## What I'm learning
 
