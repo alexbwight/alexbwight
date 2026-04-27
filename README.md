@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi, I'm Alexander 👋
 
-<!--
-**alexbwight/alexbwight** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning Python, Flask, web development, and product building by creating real deployed apps.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Wealth Dashboard
+
+Live app: https://portfolio-tracker-vqap.onrender.com  
+GitHub: https://github.com/alexbwight/portfolio-tracker
+
+A privacy-first wealth dashboard for quick portfolio insights.
+
+Features:
+- Crypto, stock, and ETF tracking
+- Live market prices
+- No login or account linking
+- Portfolio health score
+- Future projections
+- Goal estimate
+- Quick insights
+- Feedback collection through BuildPulse
+
+Tech:
+Python, Flask, yfinance, HTML/CSS, Render
+
+
+### BuildPulse
+
+Live app: https://buildpulse-y2h5.onrender.com  
+GitHub: https://github.com/alexbwight/buildpulse
+
+A simple feedback collector for side projects.
+
+Features:
+- Create feedback pages
+- Public feedback form
+- Private feedback dashboard
+- SQLite database
+- No-login MVP
+
+Tech:
+Python, Flask, SQLite, HTML/CSS, Render
+
+
+## What I'm learning
+
+- Python
+- Flask
+- Databases
+- APIs
+- Git and GitHub
+- Deployment
+- UI design
+- Product feedback
